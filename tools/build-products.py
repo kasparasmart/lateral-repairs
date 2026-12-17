@@ -93,6 +93,33 @@ CATALOGUE = [
                 ],
             },
             {
+                "slug": "multiline-core-plus",
+                "name": "MULTIline CORE+",
+                "tag": "Everyday sewer & pipe",
+                "lead": "Nano-fleece hose liner for the trenchless inner lining of pipes.",
+                "summary": "A heavier-grade CORE built on an 800 g/m² Nano fleece with a "
+                           "one-sided PP coating, for standard sewer and pipe rehabilitation up to DN 300.",
+                "pdf": "lr-assets/datasheets/LR_MULTIline_CORE_PLUS.pdf",
+                "highlights": ["DN 100 – 300", "Nano 800 g/m²", "PP coating"],
+                "note": "Preliminary — the values marked [TO CONFIRM] (wall thickness, heat resistance, "
+                        "water penetration and others) are pending the final data sheet.",
+                "specs": [
+                    ("Product code", "CORE+"),
+                    ("Length", "[TO CONFIRM]"),
+                    ("Diameter", "100, 125, 150, 200, 250, 300"),
+                    ("Wall thickness", "[TO CONFIRM]"),
+                    ("Liner undersized", "[TO CONFIRM]"),
+                    ("Heat resistance", "[TO CONFIRM]"),
+                    ("Negotiating bends", "[TO CONFIRM]"),
+                    ("Material", "Nano fleece with one-sided PP coating"),
+                    ("Textile", "Nano, 800 g/m²"),
+                    ("Coating", "One side PP, 300 g/m²"),
+                    ("Colour / coating", "[TO CONFIRM]"),
+                    ("Water penetration", "[TO CONFIRM]"),
+                    ("Storage", "[TO CONFIRM]"),
+                ],
+            },
+            {
                 "slug": "multiline-pro-45",
                 "name": "MULTIline PRO 4.5 mm",
                 "tag": "Advanced technology",
